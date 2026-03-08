@@ -1,0 +1,51 @@
+body {
+  background-color: #f8f9fa;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+.navbar {
+  background-color: #1a1a2e;
+}
+
+.navbar .navbar-brand,
+.navbar .nav-link {
+  color: #fff;
+}
+
+.navbar .nav-link:hover {
+  color: #ff4c29;
+}
+
+.page-header {
+  padding: 50px 0;
+  background-color: #ff4c29;
+  color: #fff;
+}
+
+.page-title {
+  font-size: 2.5rem;
+}
+
+.card {
+  border-radius: 1rem;
+}
+
+.btn-primary-custom {
+  background-color: #ff4c29;
+  color: #fff;
+  border: none;
+}
+
+.btn-primary-custom:hover {
+  background-color: #ff6333;
+}
+
+.btn-outline-primary-custom {
+  color: #ff4c29;
+  border-color: #ff4c29;
+}
+
+.btn-outline-primary-custom:hover {
+  background-color: #ff4c29;
+  color: #fff;
+}
